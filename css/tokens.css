@@ -1,0 +1,31 @@
+/* STARK HUD design tokens — the single source of truth for color, type, motion.
+   Rule: cyan is STRUCTURE, amber/red carry MEANING, white-hot marks live cores.
+   Pure #000/#fff are banned; everything is tinted cool. */
+:root {
+  --void: #05080D;
+  --panel: #0A1119;
+  --hud-cyan: #3FE7FF;
+  --hud-cyan-dim: #1B6B7A;
+  --ice: #BFF4FF;
+  --ice-dim: #6FA9B8;   /* secondary text: >=4.5:1 on --void; --hud-cyan-dim is for lines only */
+  --core-white: #F4FEFF;
+  --amber: #FFB23E;
+  --amber-hot: #FF7A18;
+  --red-alert: #FF3B30;
+  --grid-line: rgba(63, 231, 255, 0.08);
+  --scanline: rgba(63, 231, 255, 0.03);
+
+  --font-display: "Orbitron", "Avenir Next Condensed", sans-serif;
+  --font-ui: "Rajdhani", "Avenir Next Condensed", sans-serif;
+  --font-mono: "Share Tech Mono", ui-monospace, Menlo, monospace;
+
+  --u: 8px;
+
+  --ease-lock: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+  --t-fast: 140ms;
+  --t-med: 260ms;
+
+  --track-wide: 0.15em;
+  --track-label: 0.12em;
+}
